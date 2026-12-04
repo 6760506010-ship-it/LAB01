@@ -1,0 +1,22 @@
+:root {
+  color: #182940;
+  background: #f5f7fa;
+  font-family: "IBM Plex Sans Thai", "Leelawadee UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: clamp(1.25rem, 8vw, 7rem);
+}
+
+main {
+  max-width: 54rem;
+  margin-inline: auto;
+  padding: clamp(1.5rem, 6vw, 4rem);
+  border-top: 0.4rem solid #1d4ed8;
+  background: white;
+}
+
+header, footer { color: #40536d; }
+h1 { font-size: clamp(2.25rem, 6vw, 4.5rem); line-height: 1.12; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #cbd5e1; }
