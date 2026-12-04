@@ -20,3 +20,7 @@ main {
 header, footer { color: #40536d; }
 h1 { font-size: clamp(2.25rem, 6vw, 4.5rem); line-height: 1.12; }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #cbd5e1; }
+
+nav { margin-bottom: 1rem; }
+
+h1 { color: #1d4ed8; }
